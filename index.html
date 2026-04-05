@@ -1,0 +1,1288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'><rect width='38' height='38' rx='10' fill='%231A1A1A'/><rect x='2' y='2' width='34' height='34' rx='8' fill='%23222'/><rect x='8' y='9' width='4' height='18' rx='2' fill='white'/><path d='M12 9 L24 27' stroke='%23FF6B35' stroke-width='3.5' stroke-linecap='round'/><rect x='24' y='9' width='4' height='18' rx='2' fill='white'/><circle cx='28' cy='28' r='2.5' fill='%23FF6B35'/></svg>"
+    />
+    <link
+      rel="shortcut icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'><rect width='38' height='38' rx='10' fill='%231A1A1A'/><rect x='2' y='2' width='34' height='34' rx='8' fill='%23222'/><rect x='8' y='9' width='4' height='18' rx='2' fill='white'/><path d='M12 9 L24 27' stroke='%23FF6B35' stroke-width='3.5' stroke-linecap='round'/><rect x='24' y='9' width='4' height='18' rx='2' fill='white'/><circle cx='28' cy='28' r='2.5' fill='%23FF6B35'/></svg>"
+    />
+    <title>Noor Jehad Abu Mandeel — Front-End & WordPress Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@400;500;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav id="navbar">
+      <a
+        href="#"
+        class="nav-logo"
+        style="
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          text-decoration: none;
+        "
+      >
+        <svg
+          width="38"
+          height="38"
+          viewBox="0 0 38 38"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <!-- Abstract N-bracket logo: stylized N woven into a bracket/cursor concept -->
+          <!-- Outer rounded square frame with cut corner -->
+          <rect x="1" y="1" width="36" height="36" rx="10" fill="#1A1A1A" />
+          <!-- Inner decorative background glow -->
+          <rect
+            x="3"
+            y="3"
+            width="32"
+            height="32"
+            rx="8"
+            fill="url(#logoGrad)"
+          />
+          <!-- Stylized N mark - left vertical bar -->
+          <rect x="9" y="10" width="4" height="18" rx="2" fill="white" />
+          <!-- N diagonal stroke -->
+          <path
+            d="M 13 10 L 25 28"
+            stroke="#FF6B35"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <!-- N right vertical bar -->
+          <rect x="25" y="10" width="4" height="18" rx="2" fill="white" />
+          <!-- Cursor/pixel accent dot — bottom right -->
+          <circle cx="29" cy="29" r="2.5" fill="#FF6B35" />
+          <defs>
+            <linearGradient
+              id="logoGrad"
+              x1="3"
+              y1="3"
+              x2="35"
+              y2="35"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop offset="0%" stop-color="#2A2A2A" />
+              <stop offset="100%" stop-color="#1A1A1A" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span
+          style="
+            font-family: &quot;Cabinet Grotesk&quot;, sans-serif;
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: #1a1a1a;
+            letter-spacing: -0.5px;
+          "
+          >Noor<span style="color: #ff6b35">.</span></span
+        >
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-blob-1"></div>
+      <div class="hero-blob-2"></div>
+
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Hi there 👋 Welcome to my portfolio
+          </div>
+
+          <h1 class="hero-title">
+            I'm <span class="name">Noor,</span><br />
+            Your Next Dev.
+          </h1>
+
+          <p class="hero-subtitle">Front-End & WordPress Developer</p>
+          <p class="hero-tagline">
+            "Crafting Modern, High-End Web Experiences"
+          </p>
+
+          <div class="hero-btns">
+            <a href="#portfolio" class="btn-primary">
+              <span>View Portfolio</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <span>Hire Me</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">10<span>+</span></div>
+              <div class="stat-label">Projects Done</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">3<span>+</span></div>
+              <div class="stat-label">Years Exp.</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">100<span>%</span></div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-img-wrap">
+            <div class="hero-circle"></div>
+            <div class="hero-circle-2"></div>
+            <!-- Decorative ring around photo -->
+            <div
+              style="
+                position: absolute;
+                bottom: 0;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 278px;
+                height: 318px;
+                border-radius: 50% 50% 0 0 / 60% 60% 0 0;
+                border: 3px solid rgba(255, 107, 53, 0.35);
+                pointer-events: none;
+                z-index: 3;
+              "
+            ></div>
+
+            <div class="hero-avatar">
+              <div class="avatar-inner" style="padding: 0">
+                <img src="MyImage.png" alt="Noor Jehad Abu Mandeel" />
+              </div>
+            </div>
+
+            <!-- Floating elements -->
+            <div class="float-el deco-star">⭐</div>
+            <div class="float-el deco-star2">✦</div>
+            <div class="float-el deco-code">💻 HTML · CSS · WordPress</div>
+            <div class="float-el deco-years">✅ Over 3 Years of Experience</div>
+            <div
+              class="float-el"
+              style="
+                top: 50px;
+                right: 20px;
+                width: 10px;
+                height: 10px;
+                background: var(--orange);
+                border-radius: 50%;
+                opacity: 0.6;
+              "
+            ></div>
+            <div
+              class="float-el"
+              style="
+                bottom: 120px;
+                left: 30px;
+                width: 6px;
+                height: 6px;
+                background: var(--orange);
+                border-radius: 50%;
+                opacity: 0.4;
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-inner">
+        <div class="about-grid">
+          <div class="about-img-wrap reveal-left">
+            <div class="about-card">
+              <div
+                class="about-avatar-box"
+                style="
+                  padding: 0;
+                  overflow: hidden;
+                  border-radius: var(--radius-lg);
+                "
+              >
+                <img src="MyImage.png" alt="Noor Jehad Abu Mandeel" />
+              </div>
+              <div class="about-skill-pills">
+                <span class="pill">HTML5</span>
+                <span class="pill">CSS3</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">Tailwind CSS</span>
+                <span class="pill">Bootstrap</span>
+                <span class="pill">WordPress</span>
+                <span class="pill">Figma</span>
+                <span class="pill">Elementor</span>
+                <span class="pill">Git</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text reveal-right">
+            <div class="section-tag">About Me</div>
+            <h2 class="section-title">
+              Turning Ideas Into <span>Beautiful</span> Digital Reality
+            </h2>
+            <p>
+              Hi! I'm Noor Jehad Abu Mandeel, a passionate Front-End & WordPress
+              Developer based in Palestine. I love crafting pixel-perfect,
+              performant websites that create meaningful connections between
+              brands and their users.
+            </p>
+            <p>
+              With a strong eye for design and a love for clean code, I build
+              modern web experiences that feel as good as they look —
+              responsive, fast, and fully optimized.
+            </p>
+
+            <div class="about-features">
+              <div class="feature-item">
+                <div class="feature-icon">✨</div>
+                <div class="feature-text">
+                  <strong>Clean UI</strong>
+                  <span>Pixel-perfect interfaces</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">📱</div>
+                <div class="feature-text">
+                  <strong>Responsive Design</strong>
+                  <span>Works on all devices</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">⚡</div>
+                <div class="feature-text">
+                  <strong>Performance</strong>
+                  <span>Fast-loading sites</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">🎯</div>
+                <div class="feature-text">
+                  <strong>On-time Delivery</strong>
+                  <span>Always meeting deadlines</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem">
+              <a href="#contact" class="btn-primary">Let's Work Together →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" style="background: var(--gray-bg); padding: 80px 5%">
+      <div class="section-inner">
+        <div
+          class="skills-header reveal"
+          style="text-align: center; margin-bottom: 3.5rem"
+        >
+          <div class="section-tag" style="justify-content: center">
+            My Expertise
+          </div>
+          <h2 class="section-title">Skills &amp; <span>Technologies</span></h2>
+          <p class="section-sub" style="margin: 0 auto">
+            Tools and technologies I use to bring ideas to life
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Frontend -->
+          <div class="skill-category reveal" style="transition-delay: 0.1s">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">🎨</div>
+              <h3>Front-End</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5</span
+                  ><span class="skill-pct">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">CSS3</span
+                  ><span class="skill-pct">92%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 92%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript</span
+                  ><span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Tailwind CSS</span
+                  ><span class="skill-pct">88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Bootstrap</span
+                  ><span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: WordPress -->
+          <div class="skill-category reveal" style="transition-delay: 0.2s">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">🔧</div>
+              <h3>WordPress</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">WordPress</span
+                  ><span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Elementor Pro</span
+                  ><span class="skill-pct">93%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 93%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">WooCommerce</span
+                  ><span class="skill-pct">78%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 78%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Custom Themes</span
+                  ><span class="skill-pct">82%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 82%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">SEO Optimization</span
+                  ><span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Tools -->
+          <div class="skill-category reveal" style="transition-delay: 0.3s">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">⚡</div>
+              <h3>Tools &amp; Design</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Figma</span
+                  ><span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git / GitHub</span
+                  ><span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Responsive Design</span
+                  ><span class="skill-pct">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">UI/UX Design</span
+                  ><span class="skill-pct">82%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 82%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Performance Opt.</span
+                  ><span class="skill-pct">78%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 78%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Pills Row -->
+        <div class="tech-pills-row reveal" style="transition-delay: 0.4s">
+          <span class="tech-pill">HTML5</span>
+          <span class="tech-pill">CSS3</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">Tailwind</span>
+          <span class="tech-pill">Bootstrap</span>
+          <span class="tech-pill">WordPress</span>
+          <span class="tech-pill">Elementor</span>
+          <span class="tech-pill">Figma</span>
+          <span class="tech-pill">Git</span>
+          <span class="tech-pill">WooCommerce</span>
+          <span class="tech-pill">SEO</span>
+          <span class="tech-pill">UI/UX</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="section-inner">
+        <div class="services-header reveal">
+          <div class="section-tag">What I Do</div>
+          <h2 class="section-title">Services I <span>Offer</span></h2>
+          <p class="section-sub">
+            From concept to launch, I deliver complete web solutions tailored to
+            your goals and brand.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card reveal" style="transition-delay: 0.1s">
+            <div class="service-icon-wrap">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>
+              Beautiful, intuitive interfaces designed with the user always at
+              the center — crafted to convert and delight.
+            </p>
+            <ul>
+              <li>Wireframing & Prototyping</li>
+              <li>User Research</li>
+              <li>Figma Design Systems</li>
+              <li>Mobile-first Layouts</li>
+            </ul>
+          </div>
+
+          <div class="service-card reveal" style="transition-delay: 0.2s">
+            <div class="service-icon-wrap">💻</div>
+            <h3>Front-End Development</h3>
+            <p>
+              Transforming designs into fast, responsive, and accessible
+              HTML/CSS/JS applications.
+            </p>
+            <ul>
+              <li>HTML5, CSS3, JavaScript</li>
+              <li>Tailwind CSS & Bootstrap</li>
+              <li>Responsive Layouts</li>
+              <li>Performance Optimization</li>
+            </ul>
+          </div>
+
+          <div class="service-card reveal" style="transition-delay: 0.3s">
+            <div class="service-icon-wrap">🔧</div>
+            <h3>WordPress Development</h3>
+            <p>
+              Custom WordPress websites built for speed, SEO, and easy
+              management — tailored to your business needs.
+            </p>
+            <ul>
+              <li>Custom Themes & Plugins</li>
+              <li>Elementor Pro Builds</li>
+              <li>WooCommerce Stores</li>
+              <li>SEO & Speed Optimization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+      <div class="section-inner">
+        <div class="portfolio-header">
+          <div>
+            <div class="section-tag">My Work</div>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+          </div>
+          <p class="section-sub" style="max-width: 320px; font-size: 0.9rem">
+            A selection of my best work — each built with care and attention to
+            detail.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Project 1: Qabas -->
+          <div class="project-card reveal" style="transition-delay: 0.05s">
+            <div class="project-img">
+              <img
+                src="https://api.microlink.io/?url=https://qabas.netlify.app/&screenshot=true&meta=false&embed=screenshot.url"
+                alt="Qabas Platform"
+                style="width: 100%; height: 100%; object-fit: cover"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div
+                class="project-img-placeholder"
+                style="
+                  display: none;
+                  background: linear-gradient(135deg, #fff0ea, #ffd8c5);
+                "
+              >
+                <svg width="80" height="60" viewBox="0 0 80 60" fill="none">
+                  <rect
+                    x="5"
+                    y="10"
+                    width="70"
+                    height="45"
+                    rx="6"
+                    fill="#FF6B35"
+                    opacity="0.2"
+                  />
+                  <text
+                    x="14"
+                    y="37"
+                    font-size="10"
+                    fill="#FF6B35"
+                    font-weight="700"
+                    font-family="Arial"
+                  >
+                    QABAS
+                  </text>
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://qabas.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  >View Live ↗</a
+                >
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tag">Web App · HTML/CSS/JS</div>
+              <h3>Qabas Platform</h3>
+              <p>
+                A sleek, modern web platform with clean navigation, bold
+                typography, and smooth user experience — built with a
+                performance-first mindset.
+              </p>
+              <a
+                href="https://qabas.netlify.app/"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+                >View Project →</a
+              >
+            </div>
+          </div>
+
+          <!-- Project 2: Luxury Watch -->
+          <div class="project-card reveal" style="transition-delay: 0.1s">
+            <div class="project-img">
+              <img
+                src="https://api.microlink.io/?url=https://luxury-watchs-store.netlify.app/&screenshot=true&meta=false&embed=screenshot.url"
+                alt="Luxury Watch Store"
+                style="width: 100%; height: 100%; object-fit: cover"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div
+                class="project-img-placeholder"
+                style="
+                  display: none;
+                  background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+                "
+              >
+                <svg width="80" height="60" viewBox="0 0 80 60" fill="none">
+                  <circle
+                    cx="40"
+                    cy="30"
+                    r="20"
+                    fill="none"
+                    stroke="#C9A96E"
+                    stroke-width="2"
+                  />
+                  <circle cx="40" cy="30" r="2" fill="#C9A96E" />
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://luxury-watchs-store.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  >View Live ↗</a
+                >
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tag">E-Commerce · CSS</div>
+              <h3>Luxury Watch Store</h3>
+              <p>
+                An elegant dark-themed luxury watch e-commerce experience with
+                stunning product showcases, sophisticated UI, and smooth
+                transitions.
+              </p>
+              <a
+                href="https://luxury-watchs-store.netlify.app/"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+                >View Project →</a
+              >
+            </div>
+          </div>
+
+          <!-- Project 3: Rozi2 -->
+          <div class="project-card reveal" style="transition-delay: 0.15s">
+            <div class="project-img">
+              <img
+                src="https://api.microlink.io/?url=https://rozi2.netlify.app/&screenshot=true&meta=false&embed=screenshot.url"
+                alt="Rozi Creative Landing"
+                style="width: 100%; height: 100%; object-fit: cover"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div
+                class="project-img-placeholder"
+                style="
+                  display: none;
+                  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+                "
+              >
+                <svg width="80" height="60" viewBox="0 0 80 60" fill="none">
+                  <rect
+                    x="10"
+                    y="8"
+                    width="60"
+                    height="44"
+                    rx="8"
+                    fill="#4CAF50"
+                    opacity="0.2"
+                  />
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://rozi2.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  >View Live ↗</a
+                >
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tag">Landing Page · Tailwind CSS</div>
+              <h3>Rozi — Creative Landing</h3>
+              <p>
+                A vibrant, modern landing page with engaging visuals, clear
+                call-to-actions, and a fresh color palette designed to captivate
+                visitors instantly.
+              </p>
+              <a
+                href="https://rozi2.netlify.app/"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+                >View Project →</a
+              >
+            </div>
+          </div>
+
+          <!-- Project 4: Mobile Oasis -->
+          <div class="project-card reveal" style="transition-delay: 0.2s">
+            <div class="project-img">
+              <img
+                src="https://api.microlink.io/?url=https://mobile-oasis-store.netlify.app/&screenshot=true&meta=false&embed=screenshot.url"
+                alt="Mobile Oasis Store"
+                style="width: 100%; height: 100%; object-fit: cover"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div
+                class="project-img-placeholder"
+                style="
+                  display: none;
+                  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+                "
+              >
+                <svg width="80" height="60" viewBox="0 0 80 60" fill="none">
+                  <rect
+                    x="25"
+                    y="5"
+                    width="30"
+                    height="50"
+                    rx="8"
+                    fill="#2196F3"
+                    opacity="0.25"
+                  />
+                </svg>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://mobile-oasis-store.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  >View Live ↗</a
+                >
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tag">E-Commerce · JavaScript</div>
+              <h3>Mobile Oasis Store</h3>
+              <p>
+                A fully-featured mobile phones e-commerce store with product
+                filtering, clean card layouts, and a seamless shopping
+                experience.
+              </p>
+              <a
+                href="https://mobile-oasis-store.netlify.app/"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+                >View Project →</a
+              >
+            </div>
+          </div>
+
+          <!-- Coming Soon -->
+          <div class="reveal" style="transition-delay: 0.25s">
+            <div class="coming-soon-card">
+              <div class="cs-icon">🚀</div>
+              <h3>Something Exciting</h3>
+              <p>
+                A new project is in progress — full-stack with cutting-edge tech
+                and bold design.
+              </p>
+              <span class="coming-soon-badge">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" style="background: #fefcfa">
+      <div class="section-inner">
+        <div
+          class="process-header reveal"
+          style="text-align: center; margin-bottom: 4.5rem"
+        >
+          <div class="section-tag">How I Work</div>
+          <h2 class="section-title">My <span>Process</span></h2>
+          <p class="section-sub" style="margin: 0 auto">
+            A clear, structured approach that ensures every project is delivered
+            on time, on budget, and beyond expectations.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal" style="transition-delay: 0.1s">
+            <div class="timeline-side left">
+              <div class="timeline-card">
+                <div class="tl-num">01</div>
+                <div class="tl-icon">🔍</div>
+                <h4>Research & Discovery</h4>
+                <p>
+                  Deep dive into your goals, target audience, competitors, and
+                  brand identity to build a solid strategic foundation.
+                </p>
+                <div class="tl-tags">
+                  <span>Goals</span><span>Audience</span><span>Strategy</span>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-center">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-side right empty"></div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.2s">
+            <div class="timeline-side left empty"></div>
+            <div class="timeline-center">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-side right">
+              <div class="timeline-card">
+                <div class="tl-num">02</div>
+                <div class="tl-icon">🎨</div>
+                <h4>Design & Prototype</h4>
+                <p>
+                  Creating wireframes and high-fidelity mockups in Figma that
+                  translate your vision into a stunning visual experience.
+                </p>
+                <div class="tl-tags">
+                  <span>Wireframes</span><span>Figma</span><span>UI/UX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.3s">
+            <div class="timeline-side left">
+              <div class="timeline-card">
+                <div class="tl-num">03</div>
+                <div class="tl-icon">💻</div>
+                <h4>Development</h4>
+                <p>
+                  Building pixel-perfect, fast, and responsive code using HTML,
+                  CSS, JavaScript, and WordPress — clean, scalable, and
+                  maintainable.
+                </p>
+                <div class="tl-tags">
+                  <span>HTML/CSS/JS</span><span>WordPress</span
+                  ><span>Responsive</span>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-center">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-side right empty"></div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.4s">
+            <div class="timeline-side left empty"></div>
+            <div class="timeline-center">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-side right">
+              <div class="timeline-card">
+                <div class="tl-num">04</div>
+                <div class="tl-icon">🧪</div>
+                <h4>Testing & QA</h4>
+                <p>
+                  Thorough cross-browser and cross-device testing to ensure
+                  flawless performance, accessibility, and zero bugs before
+                  going live.
+                </p>
+                <div class="tl-tags">
+                  <span>Cross-browser</span><span>Performance</span
+                  ><span>A11y</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.5s">
+            <div class="timeline-side left">
+              <div class="timeline-card">
+                <div class="tl-num">05</div>
+                <div class="tl-icon">🚀</div>
+                <h4>Launch & Support</h4>
+                <p>
+                  Deploying your project to the world with post-launch support,
+                  SEO optimization, and ongoing improvements whenever needed.
+                </p>
+                <div class="tl-tags">
+                  <span>Deploy</span><span>SEO</span><span>Support</span>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-center">
+              <div class="timeline-dot active"></div>
+            </div>
+            <div class="timeline-side right empty"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div class="section-inner">
+        <div class="testimonials-header reveal">
+          <div class="section-tag">Kind Words</div>
+          <h2 class="section-title">What Clients <span>Say</span></h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal" style="transition-delay: 0.1s">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+              "Noor delivered our website beyond our expectations. The attention
+              to detail, clean design, and fast performance really set our brand
+              apart."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">AK</div>
+              <div>
+                <div class="author-name">Ahmad Khalil</div>
+                <div class="author-role">Startup Founder</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal" style="transition-delay: 0.2s">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+              "Incredibly professional and creative. Noor transformed our
+              outdated site into a modern, responsive masterpiece that our
+              customers love."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">SM</div>
+              <div>
+                <div class="author-name">Sara Mahmoud</div>
+                <div class="author-role">Business Owner</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal" style="transition-delay: 0.3s">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+              "Fast communication, beautiful code, and an eye for design that I
+              haven't seen in many developers. I will definitely work with Noor
+              again."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">YN</div>
+              <div>
+                <div class="author-name">Youssef Nasser</div>
+                <div class="author-role">Marketing Director</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-inner">
+        <div class="contact-grid">
+          <div class="reveal-left">
+            <div class="section-tag">Get In Touch</div>
+            <h2 class="section-title">
+              Let's Build <span>Something</span> Great
+            </h2>
+            <p>
+              Have a project in mind? I'd love to hear about it. Send me a
+              message and let's make it happen!
+            </p>
+
+            <div class="contact-links">
+              <a href="tel:+970592401839" class="contact-link-item">
+                <div class="contact-link-icon">📞</div>
+                <div class="contact-link-text">
+                  <strong>Phone</strong>
+                  <span>+970 592 401 839</span>
+                </div>
+              </a>
+              <a class="contact-link-item">
+                <div class="contact-link-icon">✉️</div>
+                <div class="contact-link-text">
+                  <strong>Email</strong>
+                  <span><span>noor.jehad.24.20@gmail.com </span></span>
+                </div>
+              </a>
+              <a
+                href="https://github.com/noor-mandeel"
+                target="_blank"
+                rel="noopener"
+                class="contact-link-item"
+              >
+                <div class="contact-link-icon">🐙</div>
+                <div class="contact-link-text">
+                  <strong>GitHub</strong>
+                  <span>github.com/noor-mandeel</span>
+                </div>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/noor-abu-mandeel-874814335/"
+                target="_blank"
+                rel="noopener"
+                class="contact-link-item"
+              >
+                <div class="contact-link-icon">💼</div>
+                <div class="contact-link-text">
+                  <strong>LinkedIn</strong>
+                  <span>Noor Abu Mandeel</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal-right">
+            <div class="contact-form" id="contactForm">
+              <h3>Send Me a Message 💬</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">First Name</label>
+                  <input type="text" id="fname" placeholder="Ahmad" />
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name</label>
+                  <input type="text" id="lname" placeholder="Khalil" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email"
+                  >Email Address
+                  <span
+                    style="
+                      color: var(--orange);
+                      font-size: 0.75rem;
+                      font-weight: 700;
+                    "
+                    >* required</span
+                  ></label
+                >
+                <input type="email" id="email" placeholder="your@email.com" />
+              </div>
+              <div class="form-group">
+                <label for="subject"
+                  >Subject
+                  <span
+                    style="
+                      color: var(--orange);
+                      font-size: 0.75rem;
+                      font-weight: 700;
+                    "
+                    >* required</span
+                  ></label
+                >
+                <input
+                  type="text"
+                  id="subject"
+                  placeholder="Let's build something amazing!"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  placeholder="Tell me about your project..."
+                ></textarea>
+              </div>
+              <button class="btn-submit" onclick="handleSubmit(event)">
+                Send Message ✉️
+              </button>
+            </div>
+
+            <!-- Success State -->
+            <div class="contact-success" id="contactSuccess">
+              <div class="success-icon">✅</div>
+              <h3>Message Sent!</h3>
+              <p>
+                Thank you for reaching out! I'll get back to you as soon as
+                possible — usually within 24 hours.
+              </p>
+              <button
+                class="btn-primary"
+                onclick="resetForm()"
+                style="margin-top: 1.5rem; border: none; cursor: pointer"
+              >
+                <span>Send Another Message</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <a
+          href="#"
+          class="footer-logo"
+          style="display: flex; align-items: center; gap: 9px"
+        >
+          <svg
+            width="32"
+            height="32"
+            viewBox="0 0 38 38"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect x="1" y="1" width="36" height="36" rx="10" fill="#FF6B35" />
+            <rect
+              x="3"
+              y="3"
+              width="32"
+              height="32"
+              rx="8"
+              fill="url(#logoGrad2)"
+            />
+            <rect x="9" y="10" width="4" height="18" rx="2" fill="white" />
+            <path
+              d="M 13 10 L 25 28"
+              stroke="white"
+              stroke-width="3.5"
+              stroke-linecap="round"
+              opacity="0.85"
+            />
+            <rect x="25" y="10" width="4" height="18" rx="2" fill="white" />
+            <circle cx="29" cy="29" r="2.5" fill="white" opacity="0.7" />
+            <defs>
+              <linearGradient
+                id="logoGrad2"
+                x1="3"
+                y1="3"
+                x2="35"
+                y2="35"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stop-color="#FF7A42" />
+                <stop offset="100%" stop-color="#FF6B35" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>Noor<span>.</span></span>
+        </a>
+        <p class="footer-copy">
+          © 2025–2026 Noor Jehad Abu Mandeel. Crafted with <span>♥</span> in
+          Palestine.
+        </p>
+        <ul class="footer-links">
+          <li>
+            <a
+              href="https://github.com/noor-mandeel"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                />
+              </svg>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/noor-abu-mandeel-874814335/"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+              LinkedIn
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a
+      href="https://wa.me/970592401839"
+      target="_blank"
+      rel="noopener"
+      class="whatsapp-btn"
+      aria-label="Chat on WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
